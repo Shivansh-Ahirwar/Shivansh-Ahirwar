@@ -40,8 +40,14 @@
 
 ## GitHub Stats:
 
-<p align="left">
-<a href="https://github.com/Shivansh-Ahirwar?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansh-Ahirwar&layout=compact&langs_count=8&cache_seconds=21600&theme=default&hide_border=false" alt="Most Used Languages"/></a>
+## Most Used Languages:
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivansh-Ahirwar&layout=compact&langs_count=8&theme=default&size_weight=0.5&count_weight=0.5&stats_format=percentages"
+    alt="Most Used Languages"
+  />
+</p>
 <a href="https://github.com/stats-organization/github-stats-extended"><img height="170" src="https://github-stats-extended.vercel.app/api?username=Shivansh-Ahirwar&custom_title=Shivansh%20Ahirwar%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true" alt="Shivansh Ahirwar's GitHub stats"/></a>
 </p>
 
