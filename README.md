@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Shivansh Ahirwar</h1>
+<h3 align="center">Hi, I'm Shivansh Ahirwar</h3>
 
-<h3 align="center">Aspiring Full-Stack Developer | Building Scalable Web Applications | Passionate Developer</h3>
+<h4 align="center">Aspiring Full-Stack Developer | Building Scalable Web Applications | Passionate Developer</h4>
 
 - 🌱 Currently learning **React, Java, MySQL** and modern web development technologies.
 - 🚀 Interested in building scalable and production - ready web applications.
