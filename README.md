@@ -1,13 +1,13 @@
-<!--<h3 align="center">Hi, I'm Shivansh Ahirwar</h3>
+<h3 align="center">Hi, I'm Shivansh Ahirwar</h3>
 
 <h4 align="center">Aspiring Full-Stack Developer | Building Scalable Web Applications | Passionate Developer</h4>
 
-- 🌱 Currently learning **React, Java, MySQL** and modern web development technologies.
-- 🚀 Interested in building scalable and production - ready web applications.
-- 🚀 All of my projects are available at **https://github.com/Shivansh-Ahirwar?tab=repositories**
-- 💼 Worked on projects like **TypeQuest, BIS-Sahayak AI and AgriGrow**.
-- 📫 Reach me at **[shivagoliya70@gmail.com](mailto:shivagoliya70@gmail.com)**.
-- 🎓 Pursuing **B.Tech in Computer Science Engineering** at Bansal College of Engineering, Mandideep.
+- Currently learning **React, Java, MySQL** and modern web development technologies.
+- Interested in building scalable and production - ready web applications.
+- All of my projects are available at **https://github.com/Shivansh-Ahirwar?tab=repositories**
+- Worked on projects like **TypeQuest, BIS-Sahayak AI and AgriGrow**.
+- Reach me at **[shivagoliya70@gmail.com](mailto:shivagoliya70@gmail.com)**.
+- Pursuing **B.Tech in Computer Science Engineering** at Bansal College of Engineering, Mandideep.
 
 ## Connect with me:
 
@@ -45,4 +45,4 @@
 <a href="https://github.com/stats-organization/github-stats-extended"><img height="170" src="https://github-stats-extended.vercel.app/api?username=Shivansh-Ahirwar&custom_title=Shivansh%20Ahirwar%27s%20GitHub%20Stats&show_icons=true&include_all_commits=true" alt="Shivansh Ahirwar's GitHub stats"/></a>
 </p>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Shivansh-Ahirwar)](https://git.io/streak-stats) -->
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Shivansh-Ahirwar)](https://git.io/streak-stats) 
